@@ -1,0 +1,6 @@
+{
+  "name": "wz-tools",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "hostRequirements": { "cpus": 2, "memory": "8gb", "storage": "32gb" }
+}
